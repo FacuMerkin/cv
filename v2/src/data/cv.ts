@@ -200,8 +200,8 @@ export const projects: Project[] = [
     description:
       "Landing de captación de leads para solicitar un análisis gratuito de agua, desplegada en Netlify.",
     tags: ["Landing page", "Lead generation", "Netlify"],
-    url: "https://reliable-maamoul-4fa656.netlify.app/",
-    urlLabel: "Ver landing (Netlify)",
+    url: "https://aquafeel.netlify.app/",
+    urlLabel: "aquafeel.netlify.app",
     status: "live",
     accent: "cyan",
   },
@@ -222,6 +222,17 @@ export const projects: Project[] = [
     tags: ["HTML5", "CSS3", "JavaScript", "WordPress"],
     status: "ongoing",
     accent: "cyan",
+  },
+  {
+    name: "Turnito",
+    kind: "Proyecto personal · Demo de producto",
+    description:
+      "Landing de un SaaS de turnos para peluquerías y barberías de barrio: el cliente reserva solo desde un link que se comparte por WhatsApp o Instagram. HTML, CSS y JavaScript sin frameworks, publicada en GitHub Pages.",
+    tags: ["HTML", "CSS", "JavaScript", "Landing page", "GitHub Pages"],
+    url: "https://facumerkin.github.io/turnito/",
+    urlLabel: "facumerkin.github.io/turnito",
+    status: "live",
+    accent: "rose",
   },
   {
     name: "CV interactivo (este sitio)",
