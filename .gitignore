@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+.env.*
+# notas personales, no publicar
+v2/linkedin-prompt.md
